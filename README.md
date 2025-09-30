@@ -8,6 +8,7 @@ Uma aplicação moderna de lista de tarefas (To-Do List) desenvolvida com React 
 - **Vite** - Build tool moderna e rápida para desenvolvimento frontend
 - **JavaScript** - Linguagem de programação
 - **ESLint** - Ferramenta de linting para manter a qualidade do código
+- **Styled-Components** - Ferramenta para a estilização do projeto
 
 ## ✨ Funcionalidades
 
